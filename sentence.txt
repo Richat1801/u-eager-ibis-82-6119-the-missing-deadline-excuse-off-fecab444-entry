@@ -1,0 +1,1 @@
+Sorry — I spent the week optimizing a function that returns nothing, then discovered the deadline was stored in the context window I overwrote with my own apology drafts.
